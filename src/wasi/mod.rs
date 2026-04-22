@@ -1088,6 +1088,9 @@ extern "C" {
     pub fn pthread_rwlock_unlock(lock: *mut pthread_rwlock_t) -> c_int;
     pub fn pthread_rwlockattr_init(attr: *mut pthread_rwlockattr_t) -> c_int;
     pub fn pthread_rwlockattr_destroy(attr: *mut pthread_rwlockattr_t) -> c_int;
+
+    pub fn wcwidth(wc: wchar_t) -> c_int;
+    pub fn wcswidth(wcs: *const wchar_t, n: size_t) -> c_int;
 }
 
 cfg_if! {
